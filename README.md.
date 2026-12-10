@@ -1,0 +1,49 @@
+# Ditema Translator
+
+## Project Overview
+The Ditema Translator is a Python-based image processing project developed as part of my Computer Science coursework.
+
+The project focuses on processing Ditema syllable images and translating them into corresponding text through image preprocessing, segmentation and syllable recognition.
+
+## Technologies Used
+- Python
+- Image Processing
+- Digital Image Processing
+- Image Segmentation
+- Bilinear Interpolation
+
+## Key Features
+
+### 1. Image Preprocessing
+- Converts RGB images into grayscale.
+- Implements adaptive local thresholding.
+- Applies dynamic thresholding to improve image processing.
+
+### 2. Character Segmentation
+- Uses projection profiles to identify syllable boundaries.
+- Extracts individual syllable regions.
+- Resizes segmented images to 28 × 28 pixels using bilinear interpolation.
+
+### 3. Syllable Recognition
+- Uses training images to support syllable recognition.
+- Processes segmented syllables to generate translated text.
+
+## Test Images
+The project includes sample Ditema word images used to test the translation process.
+
+## Project Structure
+- `TP253_ditema_translator.py` – Main Python implementation.
+- Training data – Images used for syllable recognition.
+- Test images – Sample images used to evaluate the translator.
+- Segmentation output – Visual representation of detected syllables.
+
+## Learning Outcomes
+Through this project, I gained practical experience in:
+- Python programming.
+- Image preprocessing and manipulation.
+- Algorithm implementation.
+- Image segmentation.
+- Pattern recognition.
+
+## Author
+BSc Computer Science and Statistics student.
